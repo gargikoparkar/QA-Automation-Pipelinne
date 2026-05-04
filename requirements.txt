@@ -1,0 +1,8 @@
+anthropic
+supabase
+playwright
+python-dotenv
+fastapi
+uvicorn
+openpyxl
+httpx
